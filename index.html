@@ -19,6 +19,11 @@
 
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://use.typekit.net/ybb4ydn.css">
+        <link rel="stylesheet" href="https://use.typekit.net/ybb4ydn.css">
+        <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
     </head>
 
     <body class="d-flex flex-column min-vh-100">
@@ -26,13 +31,13 @@
         </header>
         <main class="container text-center my-auto">
             <h1><b>Magic 8-Ball</b></h1>
-            <p id="response-text">Ask A Question...</p>
-            <img src="8-ball.png" alt="" id="response-img" class="img img-fluid text-center">
+            <p class="question" id="response-text">Ask A Question...</p>
+            <img src="8-ball.png" alt="" id="response-img" class="img img-fluid text-center animate__animated animate__shakeX">
             <br>
             <button onclick="shakeMagic8Ball()" class="btn btn-danger text-center">Shake the Magic 8 Ball</button>
         </main>
         <footer>
-            <p>&copy;2025 Henderson Studios</p>
+            <p class = "footertext">&copy;2025 Henderson Studios</p>
         </footer>
         <!-- Bootstrap JavaScript Libraries -->
          <script src="8ball.js"></script>

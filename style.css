@@ -3,6 +3,7 @@ h1 {
     font-weight: 300;
     font-style: normal;
     font-size: 100px;
+    text-shadow: 5px 5px 5px white;
 }
 body {
     background-image: url("retroo.jpg");
@@ -10,3 +11,61 @@ body {
     background-attachment: fixed;
     background-size: cover;
 }
+.question {
+    font-size: 50px;
+    font-family: "cofo-glassier", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 5px 5px white;
+}
+
+
+p {
+    font-size: 50px;
+    font-family: "cofo-glassier", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 5px 5px white;
+}
+.footertext {
+    font-size: 50px;
+    font-family: "cofo-glassier", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 5px 5px white;
+    padding-left: 20px;
+}
+
+.animate__animated.animate__shakeX {
+  display: inline-block;
+  margin: 0 0.5rem;
+  animation: shakeX 0.8s cubic-bezier(.36,.07,.19,.97) both;
+  animation-iteration-count: 1;
+}
+
+@keyframes shakeX {
+  0% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-8px); }
+  20%, 40%, 60%, 80% { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}
+
+.btn.btn-danger.text-center {
+  min-width: 130px;
+  height: 45px;
+  color: #fff;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  outline: none;
+  border-radius: 20px;
+  border: 2px solid #212529;
+  background: #212529;
+}
+.btn.btn-danger.text-center:hover {
+  background: #fff;
+  color: #212529
+}
+
