@@ -63,8 +63,14 @@ function shakeMagic8Ball() {
             break
     }
 
-    const responseText = document.getElementById('response-text')
-    typeWriter(responseText, answer, 45);  // 45ms per letter
+  const responseText = document.getElementById('response-text');
+
+// set text color + size BEFORE animation
+responseText.className = `display-4 ${color}`;
+
+// animate the typed answer
+typeWriter(responseText, answer, 45);
+
     responseText.classList = `display-4 ${color}`
     document.getElementById('response-img').src = `${image}`
 
