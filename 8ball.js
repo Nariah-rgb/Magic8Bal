@@ -98,3 +98,12 @@ document.addEventListener('DOMContentLoaded', () => {
 // ...existing code...
 
 }
+
+const responseText = document.getElementById('response-text');
+responseText.innerText = answer;
+
+// Retrigger animation
+responseText.classList.remove('animate__animated', 'animate__fadeIn');
+void responseText.offsetWidth; // force reflow
+responseText.classList.add('animate__animated', 'animate__fadeIn');
+
