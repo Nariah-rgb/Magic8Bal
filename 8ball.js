@@ -64,7 +64,7 @@ function shakeMagic8Ball() {
     }
 
     const responseText = document.getElementById('response-text')
-    responseText.innerText = answer
+    typeWriter(responseText, answer, 45);  // 45ms per letter
     responseText.classList = `display-4 ${color}`
     document.getElementById('response-img').src = `${image}`
 
@@ -99,11 +99,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
 }
 
-const responseText = document.getElementById('response-text');
-responseText.innerText = answer;
+function typeWriter(element, text, speed = 50) {
+    element.textContent = "";
+    let i = 0;
 
-// Retrigger animation
-responseText.classList.remove('animate__animated', 'animate__fadeIn');
-void responseText.offsetWidth; // force reflow
-responseText.classList.add('animate__animated', 'animate__fadeIn');
+    function typing() {
+        if (i < text.length) {
+            element.textContent += text.charAt(i);
+            i++;
+            setTimeout(typing, speed);
+        }
+    }
+
+    typing();
+}
 
